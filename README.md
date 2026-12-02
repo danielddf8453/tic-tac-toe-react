@@ -43,6 +43,6 @@ src/
 └── main.jsx
 ```
 
-## Daniel Dantas de Farias, Sistemas da Informação, 4o Período NOITE
+## Estudante
 
-
+**Nome completo: Daniel Dantas de Farias
